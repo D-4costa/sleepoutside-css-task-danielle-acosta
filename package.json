@@ -1,0 +1,12 @@
+{
+  "name": "sleepoutside-css-task",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
